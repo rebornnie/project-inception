@@ -1,0 +1,29 @@
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# 临时文件与本地缓存
+.tmp/
+*.tmp
+*.log
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+
+# 环境配置（保留模板）
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# AI 工具本地状态与评测临时产物
+.claude/
+.codex/
+.gemini/
+*-workspace/
